@@ -1,0 +1,36 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add embedded video reel section",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "summary": "Create a 'Showreel' section with embedded video player between Hero and Services sections",
+      "acceptanceCriteria": [
+        "A 'Showreel' or 'Watch the Reel' section is visible on the page between the Hero and Services sections.",
+        "The section contains an embedded video player (YouTube/Vimeo iframe) or a styled placeholder with a play button overlay if no video URL is configured.",
+        "The section is styled with the dark cinematic theme — dark background, orange accent highlights, bold modern typography.",
+        "The section includes a heading (e.g., 'Watch the Reel') and a short supporting tagline.",
+        "The video player is responsive and displays correctly on both desktop and mobile screen sizes.",
+        "The Navigation bar includes a smooth-scroll link to the Showreel section."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ShowreelSection.tsx",
+          "operation": "create",
+          "description": "Create a new ShowreelSection component that displays a 'Watch the Reel' heading, supporting tagline, and an embedded video player using an iframe (YouTube/Vimeo). Include a styled placeholder with a play button overlay when no video URL is configured. Style the section with dark cinematic theme (deep blacks, electric orange accents from the existing color system), ensure responsive behavior for desktop and mobile, and add an id='showreel' attribute for smooth-scroll navigation."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import the new ShowreelSection component and place it in the layout between the HeroSection and ServicesSection components to match the required section order."
+        },
+        {
+          "path": "frontend/src/components/Navigation.tsx",
+          "operation": "modify",
+          "description": "Add a 'Showreel' navigation link that smooth-scrolls to the #showreel section. Insert the link in the navigation menu between the existing 'Home' and 'Services' links to maintain logical flow. Ensure the link is included in both desktop and mobile navigation menus and participates in the active section highlighting logic."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Building a portfolio/business website for Ayush Vishwakarma's FPV drone brand 'AyushFPV'. The site will showcase his drone cinematography services for weddings, commercials, and real estate.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-full-page-hero-section-featuring-the-brand-name-ayushfpv-the-owner-name-ayush-vishwakarma-a-compelling-tagline-about-fpv-drone-cinematography-and-a-prominent-call-to-action-button-to-contact-or-book",
+      "title": "Create a full-page hero section featuring the brand name 'AyushFPV', the owner name 'Ayush Vishwakarma', a compelling tagline about FPV drone cinematography, and a prominent call-to-action button to contact or book.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-services-section-with-three-distinct-service-cards-wedding-videography-commercial-videography-and-real-estate-aerial-photography-videography-each-card-should-include-a-title-short-description-and-an-icon-or-visual-element",
+      "title": "Create a Services section with three distinct service cards: Wedding Videography, Commercial Videography, and Real Estate Aerial Photography/Videography. Each card should include a title, short description, and an icon or visual element.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-portfolio-gallery-section-that-displays-a-grid-of-placeholder-video-thumbnail-cards-each-card-should-show-a-category-label-wedding-commercial-or-real-estate-and-a-play-button-overlay-include-filter-tabs-to-filter-by-category",
+      "title": "Create a Portfolio/Gallery section that displays a grid of placeholder video thumbnail cards. Each card should show a category label (Wedding, Commercial, or Real Estate) and a play button overlay. Include filter tabs to filter by category.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-me-section-with-a-photo-placeholder-ayush-vishwakarma-s-name-a-short-bio-about-his-passion-for-fpv-drone-cinematography-and-key-highlights-such-as-years-of-experience-project-count-and-areas-served",
+      "title": "Create an About Me section with a photo placeholder, Ayush Vishwakarma's name, a short bio about his passion for FPV drone cinematography, and key highlights such as years of experience, project count, and areas served.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-section-with-a-form-containing-fields-for-name-email-phone-number-service-type-dropdown-wedding-commercial-real-estate-message-and-a-submit-button-the-form-should-store-submissions-in-the-backend",
+      "title": "Create a Contact section with a form containing fields for name, email, phone number, service type (dropdown: Wedding, Commercial, Real Estate), message, and a submit button. The form should store submissions in the backend.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-sticky-navigation-bar-with-the-ayushfpv-logo-brand-name-and-smooth-scroll-links-to-all-sections-home-services-portfolio-about-contact-include-a-mobile-hamburger-menu-for-smaller-screens",
+      "title": "Create a sticky navigation bar with the AyushFPV logo/brand name and smooth-scroll links to all sections (Home, Services, Portfolio, About, Contact). Include a mobile hamburger menu for smaller screens.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-dark-cinematic-visual-theme-throughout-the-site-deep-blacks-and-dark-grays-as-background-with-vivid-accent-colors-such-as-electric-orange-or-neon-cyan-for-highlights-ctas-and-hover-states-use-bold-modern-typography-the-overall-feel-should-evoke-speed-precision-and-aerial-cinematography",
+      "title": "Apply a dark, cinematic visual theme throughout the site — deep blacks and dark grays as background, with vivid accent colors (such as electric orange or neon cyan) for highlights, CTAs, and hover states. Use bold, modern typography. The overall feel should evoke speed, precision, and aerial cinematography.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-generated-images-hero-background-drone-silhouette-icon-and-service-icons-as-static-assets-from-frontend-public-assets-generated",
+      "title": "Render generated images (hero background, drone silhouette icon, and service icons) as static assets from frontend/public/assets/generated.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-showreel-section-on-the-website-where-visitors-can-watch-ayushfpv-drone-footage-directly-on-the-page-the-section-should-embed-a-video-player-using-an-iframe-for-a-youtube-or-vimeo-url-with-a-visually-appealing-placeholder-thumbnail-and-a-play-button-overlay-if-no-url-is-set-it-should-be-placed-between-the-hero-and-services-sections-styled-consistently-with-the-dark-cinematic-theme-deep-blacks-electric-orange-accents-and-include-a-section-title-like-watch-the-reel-and-a-short-tagline",
+      "title": "Create a 'Showreel' section on the website where visitors can watch AyushFPV drone footage directly on the page. The section should embed a video player (using an iframe for a YouTube or Vimeo URL, with a visually appealing placeholder/thumbnail and a play button overlay if no URL is set). It should be placed between the Hero and Services sections, styled consistently with the dark cinematic theme (deep blacks, electric orange accents), and include a section title like 'Watch the Reel' and a short tagline.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Hero section with brand name AyushFPV and tagline",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Services section covering Wedding, Commercial, and Real Estate",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Portfolio/Gallery section to showcase drone footage",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "About Me section for Ayush Vishwakarma",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Contact form for client inquiries",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Embedded video reel section so visitors can watch drone footage directly on the site",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "AyushFPV",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

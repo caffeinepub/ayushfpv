@@ -1,0 +1,43 @@
+{
+  "kind": "build_request",
+  "title": "Add embedded video reel section",
+  "projectName": "AyushFPV",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "text": "Create a 'Showreel' section on the website where visitors can watch AyushFPV drone footage directly on the page. The section should embed a video player (using an iframe for a YouTube or Vimeo URL, with a visually appealing placeholder/thumbnail and a play button overlay if no URL is set). It should be placed between the Hero and Services sections, styled consistently with the dark cinematic theme (deep blacks, electric orange accents), and include a section title like 'Watch the Reel' and a short tagline.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "add an embedded video reel section so visitors can watch your drone footage directly on the site"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A 'Showreel' or 'Watch the Reel' section is visible on the page between the Hero and Services sections.",
+        "The section contains an embedded video player (YouTube/Vimeo iframe) or a styled placeholder with a play button overlay if no video URL is configured.",
+        "The section is styled with the dark cinematic theme — dark background, orange accent highlights, bold modern typography.",
+        "The section includes a heading (e.g., 'Watch the Reel') and a short supporting tagline.",
+        "The video player is responsive and displays correctly on both desktop and mobile screen sizes.",
+        "The Navigation bar includes a smooth-scroll link to the Showreel section."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any files under frontend/src/hooks/ or frontend/src/components/ui.",
+    "Do not alter the existing backend schema or Motoko actor.",
+    "Video embedding must use an iframe (YouTube/Vimeo) or a static placeholder — no backend video storage."
+  ],
+  "nonGoals": [
+    "Uploading or hosting video files directly on the canister.",
+    "Building a video management admin panel.",
+    "Adding a comment or rating system for the video reel."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

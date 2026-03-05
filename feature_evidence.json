@@ -1,0 +1,25 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-showreel-section-on-the-website-where-visitors-can-watch-ayushfpv-drone-footage-directly-on-the-page-the-section-should-embed-a-video-player-using-an-iframe-for-a-youtube-or-vimeo-url-with-a-visually-appealing-placeholder-thumbnail-and-a-play-button-overlay-if-no-url-is-set-it-should-be-placed-between-the-hero-and-services-sections-styled-consistently-with-the-dark-cinematic-theme-deep-blacks-electric-orange-accents-and-include-a-section-title-like-watch-the-reel-and-a-short-tagline",
+      "featureTitle": "Create a 'Showreel' section on the website where visitors can watch AyushFPV drone footage directly on the page. The section should embed a video player (using an iframe for a YouTube or Vimeo URL, with a visually appealing placeholder/thumbnail and a play button overlay if no URL is set). It should be placed between the Hero and Services sections, styled consistently with the dark cinematic theme (deep blacks, electric orange accents), and include a section title like 'Watch the Reel' and a short tagline.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Navigation.tsx",
+        "frontend/src/components/ShowreelSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

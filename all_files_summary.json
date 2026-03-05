@@ -1,0 +1,23 @@
+{
+  "backend/main.mo": "Motoko actor that manages service booking requests with submit, retrieve, delete, and clear operations, storing requests in a mutable list with auto-incrementing IDs.",
+  "feature_evidence.json": "Feature evidence report documenting the Showreel section implementation, listing the affected files, component dependencies, and test IDs with high confidence.",
+  "frontend-file-summaries.txt": "JSON map of frontend file paths to one-line summaries describing each file's role in the AyushFPV aerial cinematography website.",
+  "frontend/index.css": "Tailwind base stylesheet defining OKLCH CSS custom properties for light and dark color themes including background, foreground, sidebar, and chart tokens.",
+  "frontend/index.html": "HTML entry point for the AyushFPV app that loads Google Fonts (Bebas Neue, Rajdhani, Inter) and mounts the React app via main.tsx.",
+  "frontend/src/App.tsx": "Root React component that assembles the full page by rendering Navigation, HeroSection, ShowreelSection, ServicesSection, PortfolioSection, AboutSection, ContactSection, and Footer in order.",
+  "frontend/src/components/AboutSection.tsx": "About section displaying a styled profile photo placeholder with brand name, skill stats grid (experience, projects, cities, quality), and a scroll-to-contact CTA.",
+  "frontend/src/components/ContactSection.tsx": "Booking/contact form with fields for name, email, phone, service selection, and message; validates inputs and submits to the backend canister via a React Query mutation.",
+  "frontend/src/components/Footer.tsx": "Site footer with brand logo, tagline, Instagram/YouTube social links, quick navigation links, services list, copyright, and a caffeine.ai attribution link.",
+  "frontend/src/components/HeroSection.tsx": "Full-screen hero section for AyushFPV with a background image, brand name, tagline, and CTA buttons that smooth-scroll to the contact and portfolio sections.",
+  "frontend/src/components/Navigation.tsx": "Fixed top navigation bar with scroll-aware active section highlighting, a logo, desktop nav links, and a mobile hamburger menu.",
+  "frontend/src/components/PortfolioSection.tsx": "Portfolio gallery section displaying 9 drone cinematography projects with category filter tabs (All, Wedding, Commercial, Real Estate) and gradient placeholder cards.",
+  "frontend/src/components/ServicesSection.tsx": "Services section showcasing three offerings—Wedding Videography, Commercial Videography, and Real Estate Aerial—each with an image, icon, description, and feature list.",
+  "frontend/src/components/ShowreelSection.tsx": "Showreel section with a 16:9 video player that embeds a YouTube video when a video ID is set, or displays a styled decorative placeholder with a play button.",
+  "frontend/src/hooks/useActor.ts": "Custom React hook that creates and caches an Internet Computer actor (authenticated or anonymous) using React Query, and invalidates dependent queries whenever the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides a React context and hook for Internet Identity authentication on the ICP platform, managing login state, identity persistence, and AuthClient lifecycle.",
+  "frontend/src/hooks/useQueries.ts": "Defines a `useSubmitRequest` mutation hook that calls the backend actor's `submitRequest` method and invalidates the 'requests' query cache on success.",
+  "frontend/src/index.css": "Global stylesheet that sets up Tailwind base/components/utilities, defines CSS custom properties for a dark cinematic color theme (oklch-based), and adds utility classes for typography, gradients, and glow effects.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app wrapped with `QueryClientProvider` and `InternetIdentityProvider`.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the default theme with custom brand colors (orange/dark palette using oklch), typography/heading font families, border radii, box shadows, and enabling typography, container-queries, and animate plugins.",
+  "project_state.json": "Tracks the project state for AyushFPV's portfolio/business website, listing implemented features (hero, services, portfolio, about, contact, navbar, dark theme) and metadata like version and architectural notes."
+}
